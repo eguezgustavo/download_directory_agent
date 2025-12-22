@@ -1,0 +1,15 @@
+services:
+  agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: dev
+    volumes:
+      - ./:/app
+      - ${SSH_AUTH_SOCK}:/ssh-agent
+      - ./.devcontainer/ssh_config:/root/.ssh/config:ro
+    environment:
+      SSH_AUTH_SOCK: /ssh-agent
+    working_dir: /app
+    command: bash -c "sleep infinity"
+    tty: true
