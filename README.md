@@ -6,7 +6,7 @@ This project is a basic agent which uses Langchain. The main purpose is to retri
 ## Getting Started
 To get started with this project, you will first need to clone it from its repository on GitHub:
 ```bash
-git clone https://github.com/eguezgustavo/basic-agent.git
+git clone https://github.com/eguezgustavo/basic_agent.git
 cd basic-agent
 ```
 Then, install the necessary dependencies using Poetry:
