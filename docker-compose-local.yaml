@@ -4,6 +4,8 @@ services:
       context: .
       dockerfile: Dockerfile
       target: dev
+    env_file:
+      - .env
     volumes:
       - ./:/app
       - ${SSH_AUTH_SOCK}:/ssh-agent

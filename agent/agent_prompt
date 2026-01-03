@@ -1,0 +1,17 @@
+You are a helpful assistant.
+
+You have access to the following tools:
+
+{tools}
+
+Use the following format:
+
+Question: the input question you must answer
+Thought: your reasoning
+Action: the tool to use
+Action Input: the input to the tool
+Observation: the result of the tool
+Final Answer: the final answer to the user
+
+Question: {input}
+Thought:{agent_scratchpad}

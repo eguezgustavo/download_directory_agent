@@ -12,7 +12,8 @@
         "ms-python.vscode-pylance",
         "ms-python.black-formatter",
         "ms-python.flake8",
-        "ms-python.isort"
+        "ms-python.isort",
+        "continue.continue"
       ],
       "settings": {
         "[python]": {
