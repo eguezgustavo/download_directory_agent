@@ -37,7 +37,8 @@ class OllamaAgent:
     def invoke_open(self, prompt: str) -> Message:
         result = self.agent.invoke({
             "messages": [
-                {"role": "user", "content": prompt}
+                {"role": message.type, "content": message.content}
+                for message in self.messages
             ]
         })
 
